@@ -18,7 +18,7 @@ JU090-6039P-08409-8J0QH-2YR7F
 
 4Y09U-AJK97-089Z0-A3054-83KLA
 
-_Rocky Linux - 9.5_ - O Rocky Linux tem base no projeto CENTOS que é o mesmo da REDHAT ( Que utilizamos na Nuclea)
+_Rocky Linux - 9.5_ - O Rocky Linux tem base no projeto CENTOS que é o mesmo da REDHAT
 
 https://rockylinux.org/download
 
