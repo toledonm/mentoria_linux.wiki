@@ -40,13 +40,13 @@ Os comandos basicos são geralmente encontrados em todas as distribuições inde
 
 **Gerenciamento de Processos**
 * ps – Lista processos em execução
-top – Exibe processos em tempo real
-htop – Similar ao top, mas mais interativo
-kill – Encerra um processo pelo PID
-pkill – Mata processos pelo nome
-jobs – Exibe processos em segundo plano
-fg – Traz um processo suspenso para primeiro plano
-bg – Continua um processo suspenso em segundo plano
+* top – Exibe processos em tempo real
+* htop – Similar ao top, mas mais interativo
+* kill – Encerra um processo pelo PID
+* pkill – Mata processos pelo nome
+* jobs – Exibe processos em segundo plano
+* fg – Traz um processo suspenso para primeiro plano
+* bg – Continua um processo suspenso em segundo plano
 
 **Gerenciamento de Usuários**
 * whoami – Exibe o usuário atual
