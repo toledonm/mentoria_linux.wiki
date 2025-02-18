@@ -4,6 +4,80 @@ O **kernel** do Linux é o núcleo do sistema operacional, responsável por gere
 
 ![](https://www.veeble.com/kb/wp-content/uploads/2023/11/linux-architecture.png)
 
+# Estrutuda de diretórios do Sistema Operacional
+
+Quando o sistema operacional é instalado ele automaticamente cria uma estrutura de diretórios onde será gravado seus arquivos de configuração e executáveis que servirão para seu funcionamento.
+
+A estrutura de diretórios do Linux segue o padrão Filesystem Hierarchy Standard (FHS), onde todos os diretórios partem da raiz /. Abaixo está a estrutura básica e a função de cada diretório:
+
+/
+├── bin
+├── boot
+├── dev
+├── etc
+├── home
+├── lib
+├── media
+├── mnt
+├── opt
+├── proc
+├── root
+├── run
+├── sbin
+├── srv
+├── sys
+├── tmp
+├── usr
+└── var
+
+**Descrição de cada diretório:**
+
+/ (Raiz) → Diretório principal do sistema, contendo todos os outros diretórios.
+
+/bin (Binaries) → Armazena binários essenciais do sistema, como ls, cp, mv, rm.
+
+/boot → Contém arquivos necessários para a inicialização do sistema, como o kernel (vmlinuz) e o GRUB.
+
+/dev (Devices) → Guarda arquivos especiais que representam dispositivos do hardware, como discos (/dev/sda), partições, terminais, etc.
+
+/etc (Etcetera) → Diretório de arquivos de configuração do sistema e serviços, como /etc/passwd, /etc/hosts.
+
+/home → Diretório onde ficam os arquivos dos usuários comuns, ex: /home/user.
+
+/lib (Libraries) → Contém bibliotecas essenciais (.so – shared objects) utilizadas pelos binários de /bin e /sbin.
+
+/media → Ponto de montagem para mídias removíveis, como pendrives e CDs (/media/usb).
+
+/mnt → Diretório para montagem manual de dispositivos externos, como discos adicionais.
+
+/opt (Optional) → Usado para instalação de softwares opcionais de terceiros.
+
+/proc → Diretório virtual que contém informações sobre processos e o sistema, como /proc/cpuinfo.
+
+/root → Diretório pessoal do usuário root (superusuário).
+
+/run → Armazena arquivos temporários do sistema e processos, como sockets e PIDs.
+
+/sbin (System Binaries) → Contém comandos administrativos usados pelo root, como fsck, reboot.
+
+/srv (Service) → Diretório para armazenar dados de serviços e servidores, como um servidor web.
+
+/sys → Outro sistema virtual, usado para interagir com o kernel e o hardware.
+
+/tmp (Temporary) → Armazena arquivos temporários, geralmente excluídos após um reboot.
+
+/usr (User System Resources) → Contém programas e bibliotecas adicionais instaladas pelo usuário.
+
+/usr/bin → Binários de programas comuns (não essenciais).
+
+/usr/sbin → Binários administrativos (não essenciais).
+
+/usr/lib → Bibliotecas para programas de /usr/bin e /usr/sbin.
+
+/usr/share → Arquivos compartilhados, como ícones, manuais, fontes.
+
+/var (Variable Data) → Armazena arquivos variáveis, como logs, cache, filas de impressão e e-mails.
+
 # Comandos Basicos.
 Os comandos basicos são geralmente encontrados em todas as distribuições independentemente se você estiver utilizando uma distro Centos, Debian ou Unix.
 
