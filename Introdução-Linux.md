@@ -11,6 +11,7 @@ Quando o sistema operacional é instalado ele automaticamente cria uma estrutura
 A estrutura de diretórios do Linux segue o padrão Filesystem Hierarchy Standard (FHS), onde todos os diretórios partem da raiz /. Abaixo está a estrutura básica e a função de cada diretório:
 
 /
+
 ├── bin
 
 ├── boot
