@@ -12,23 +12,41 @@ A estrutura de diretórios do Linux segue o padrão Filesystem Hierarchy Standar
 
 /
 ├── bin
+
 ├── boot
+
 ├── dev
+
 ├── etc
+
 ├── home
+
 ├── lib
+
 ├── media
+
 ├── mnt
+
 ├── opt
+
 ├── proc
+
 ├── root
+
 ├── run
+
 ├── sbin
+
 ├── srv
+
 ├── sys
+
 ├── tmp
+
 ├── usr
+
 └── var
+
 
 **Descrição de cada diretório:**
 
