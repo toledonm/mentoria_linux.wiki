@@ -1,0 +1,5 @@
+Estrutuda do Linux.
+
+O **kernel** do Linux é o núcleo do sistema operacional, responsável por gerenciar hardware e software. Ele é dividido em camadas principais: gerenciamento de processos, gerenciamento de memória, sistemas de arquivos, drivers de dispositivo e rede. Atua como intermediário entre o hardware e os programas do usuário. O **shell** é a interface entre o usuário e o kernel, permitindo a execução de comandos. No Linux, há vários tipos de shell, sendo o **Bash** (Bourne Again Shell) o mais comum. Outros incluem Zsh, Fish, Csh e Ksh, cada um com características distintas. O Bash oferece recursos avançados como autocompletar comandos, histórico e scripts. Ele é amplamente usado para automação de tarefas e administração de sistemas.
+
+![](https://www.veeble.com/kb/wp-content/uploads/2023/11/linux-architecture.png)
