@@ -8,18 +8,18 @@ O **kernel** do Linux é o núcleo do sistema operacional, responsável por gere
 Os comandos basicos são geralmente encontrados em todas as distribuições independentemente se você estiver utilizando uma distro Centos, Debian ou Unix.
 
 **Gerenciamento de Arquivos e Diretórios**
-ls – Lista arquivos e diretórios
-cd – Navega entre diretórios
-pwd – Exibe o caminho do diretório atual
-mkdir – Cria um diretório
-rmdir – Remove um diretório vazio
-rm -r – Remove diretórios e arquivos recursivamente
-cp – Copia arquivos e diretórios
-mv – Move ou renomeia arquivos e diretórios
-touch – Cria um arquivo vazio
-find – Localiza arquivos e diretórios
-locate – Busca rapidamente por arquivos
-stat – Exibe detalhes sobre um arquivo
+* ls – Lista arquivos e diretórios
+* cd – Navega entre diretórios
+* pwd – Exibe o caminho do diretório atual
+* mkdir – Cria um diretório
+* rmdir – Remove um diretório vazio
+* rm -r – Remove diretórios e arquivos recursivamente
+* cp – Copia arquivos e diretórios
+* mv – Move ou renomeia arquivos e diretórios
+* touch – Cria um arquivo vazio
+* find – Localiza arquivos e diretórios
+* locate – Busca rapidamente por arquivos
+* stat – Exibe detalhes sobre um arquivo
 
 **Manipulação de Arquivos**
 cat – Exibe o conteúdo de um arquivo
