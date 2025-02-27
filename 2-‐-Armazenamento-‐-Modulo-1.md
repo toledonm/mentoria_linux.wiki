@@ -95,6 +95,7 @@ Existem vários tipos de filesystems, cada um com suas vantagens e casos de uso 
    Servidores de armazenamento, bancos de dados, sistemas de backup e serviços de nuvem.
 
 
+### Resumo e Comparação
 
 Filesystem | Tipo | Características | Caso de Uso
 -- | -- | -- | --
