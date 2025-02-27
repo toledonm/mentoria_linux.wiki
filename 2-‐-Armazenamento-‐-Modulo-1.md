@@ -56,7 +56,7 @@ Existem vários tipos de filesystems, cada um com suas vantagens e casos de uso 
 * Permite acesso remoto a arquivos como se estivessem locais.
 * Utilizado em servidores corporativos e ambientes de virtualização.
 
-## Usos Corporativos, GPFS, GFS2, ZFS
+## Para uso Corporativo
 
 ### GPFS (IBM General Parallel File System) – Agora Spectrum Scale
    Filesytem de alto desempenho para grandes volumes de dados.
