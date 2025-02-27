@@ -100,7 +100,7 @@ A estrutura de diretórios do Linux segue o padrão Filesystem Hierarchy Standar
 # Comandos Basicos.
 Os comandos basicos são geralmente encontrados em todas as distribuições independentemente se você estiver utilizando uma distro Centos, Debian ou Unix.
 
-**Gerenciamento de Arquivos e Diretórios**
+### Gerenciamento de Arquivos e Diretórios
 * ls – Lista arquivos e diretórios
 * cd – Navega entre diretórios
 * pwd – Exibe o caminho do diretório atual
@@ -114,7 +114,7 @@ Os comandos basicos são geralmente encontrados em todas as distribuições inde
 * locate – Busca rapidamente por arquivos
 * stat – Exibe detalhes sobre um arquivo
 
-**Manipulação de Arquivos**
+### Manipulação de Arquivos
 * cat – Exibe o conteúdo de um arquivo
 * tac – Exibe um arquivo de trás para frente
 * head – Mostra as primeiras linhas de um arquivo
@@ -126,12 +126,12 @@ Os comandos basicos são geralmente encontrados em todas as distribuições inde
 * diff – Compara diferenças entre arquivos
 * grep – Pesquisa por padrões dentro de arquivos
 
-**Permissões e Proprietários**
+### Permissões e Proprietários
 * chmod – Altera permissões de arquivos
 * chown – Muda o dono de um arquivo ou diretório
 * chgrp – Modifica o grupo de um arquivo
 
-**Gerenciamento de Processos**
+### Gerenciamento de Processos
 * ps – Lista processos em execução
 * top – Exibe processos em tempo real
 * htop – Similar ao top, mas mais interativo
@@ -141,7 +141,7 @@ Os comandos basicos são geralmente encontrados em todas as distribuições inde
 * fg – Traz um processo suspenso para primeiro plano
 * bg – Continua um processo suspenso em segundo plano
 
-**Gerenciamento de Usuários**
+### Gerenciamento de Usuários
 * whoami – Exibe o usuário atual
 * who – Mostra usuários conectados
 * id – Exibe informações do usuário e grupo
@@ -150,7 +150,7 @@ Os comandos basicos são geralmente encontrados em todas as distribuições inde
 * usermod – Modifica atributos de um usuário
 * deluser – Remove um usuário
 
-**Sistema e Informações**
+### Sistema e Informações
 * uname -a – Exibe informações do sistema
 * df -h – Mostra espaço em disco disponível
 * du -sh – Exibe o tamanho de um diretório
