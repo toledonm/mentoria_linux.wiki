@@ -102,3 +102,69 @@ Filesystem | Tipo | Características | Caso de Uso
 GPFS | Distribuído | Armazenamento em cluster de alto desempenho | HPC, Big Data, IA
 GFS2 | Clusterizado | Acesso simultâneo por múltiplos servidores | Bancos de dados e virtualização
 ZFS | Local/Rede | RAID embutido, snapshots, correção de erros | Storages, servidores de backup
+
+# Armazenamento em Cloud ( AWS )
+
+A Amazon Web Services (AWS) oferece diferentes tipos de armazenamento para atender a diversas necessidades, desde arquivos estáticos até bancos de dados de alto desempenho. Aqui estão os principais tipos:
+
+
+### 1. Amazon S3 (Simple Storage Service) – Armazenamento de Objetos
+   Armazenamento escalável para arquivos e objetos.
+
+* Armazena dados em "buckets" com alta durabilidade (99,999999999%).
+* Suporta diferentes classes de armazenamento (Standard, IA, Glacier).
+* Ideal para backup, Big Data, sites estáticos e mídia.
+
+  Exemplos de uso:
+
+  Hospedagem de imagens e vídeos, logs de aplicativos, backup e recuperação.
+
+### 2. Amazon EBS (Elastic Block Store) – Armazenamento em Bloco
+   Discos virtuais para instâncias EC2.
+
+* Armazena dados como um HD/SSD virtual conectado a uma máquina EC2.
+* Tipos: gp3, io1/io2 (SSD), st1, sc1 (HDD) para diferentes cargas de trabalho.
+* Permite snapshots para backup.
+
+  Exemplos de uso:
+  Bancos de dados em EC2, sistemas operacionais, aplicações críticas.
+
+### 3. Amazon EFS (Elastic File System) – Armazenamento de Arquivos
+   Sistema de arquivos compartilhado e escalável.
+
+* Montado em várias instâncias EC2 ao mesmo tempo.
+* Cresce e reduz automaticamente sem precisar de provisionamento.
+* Ideal para microsserviços, análises de Big Data e aplicações distribuídas.
+
+   Exemplos de uso:
+   Compartilhamento de arquivos entre servidores, machine learning, aplicações web.
+
+### 4. Amazon FSx – Armazenamento de Arquivos Especializado
+   Oferece sistemas de arquivos otimizados.
+
+* FSx for Windows File Server → Compartilhamento de arquivos para ambientes Windows.
+* FSx for Lustre → Armazenamento de alto desempenho para computação pesada.
+
+  Exemplos de uso:
+  FSx for Windows → Servidores de arquivos corporativos.
+  FSx for Lustre → Processamento de grandes datasets em IA/ML.
+
+### 5. Amazon Glacier & Glacier Deep Archive – Arquivamento de Dados
+  Armazenamento barato para longo prazo.
+
+* Custo extremamente baixo.
+* Projetado para retenção de dados, auditorias e backups de longo prazo.
+* Requer tempo para recuperação (minutos a horas).
+
+   Exemplos de uso:
+   Arquivamento de logs, backups de anos anteriores, documentos fiscais.
+
+### Resumo e Comparação
+
+Serviço | Tipo | Melhor Uso
+-- | -- | --
+S3 | Objetos | Backup, sites estáticos, mídia, logs
+EBS | Blocos | Discos para EC2 (bancos de dados, SO)
+EFS | Arquivos | Compartilhamento entre múltiplos EC2s
+FSx | Arquivos | Windows (FSx-W) ou HPC (FSx-Lustre)
+Glacier | Arquivos | Arquivamento de longo prazo
