@@ -1,4 +1,14 @@
-# Logical Volume Manager
+# Armazenamento de Dados.
+
+### Tipos de Devices(Discos)
+
+Os Discos(HDs ou NVMEs) podem ser utilizados e apresentados de diversas formas para um servidor.
+
+O metodos mais classicos são Local e Storage Server, a diferença entre eles é o protocolo de comunicação, sendo o local scsi através de uma controladora scsi ou Fibra (Fiber Channel / FC) utilizado como meio de comunicação entre o storage e o servidor.
+
+Alguns Storage como por exemplo NETAPP utilizando protocolo iSCSI, diferente da Fibra, é utilizada a propria rede (cabo utp) para a comunicação entre o storage e o servidor.
+
+### Logical Volume Manager
 
 O LVM é uma camada isolada do sistema operacional responsavel pelo encapisulamento de discos fisicos permitindo a criação de pools de disco, isto é, permitir que discos fisicos sejam agredados uns aos outros para somar seu espaço de armazenamento sem a necessidade de migração dos dados de um disco pequeno para um maior.
 
@@ -127,6 +137,7 @@ A Amazon Web Services (AWS) oferece diferentes tipos de armazenamento para atend
 * Permite snapshots para backup.
 
   Exemplos de uso:
+
   Bancos de dados em EC2, sistemas operacionais, aplicações críticas.
 
 ### 3. Amazon EFS (Elastic File System) – Armazenamento de Arquivos
@@ -137,6 +148,7 @@ A Amazon Web Services (AWS) oferece diferentes tipos de armazenamento para atend
 * Ideal para microsserviços, análises de Big Data e aplicações distribuídas.
 
    Exemplos de uso:
+
    Compartilhamento de arquivos entre servidores, machine learning, aplicações web.
 
 ### 4. Amazon FSx – Armazenamento de Arquivos Especializado
@@ -146,7 +158,9 @@ A Amazon Web Services (AWS) oferece diferentes tipos de armazenamento para atend
 * FSx for Lustre → Armazenamento de alto desempenho para computação pesada.
 
   Exemplos de uso:
+
   FSx for Windows → Servidores de arquivos corporativos.
+
   FSx for Lustre → Processamento de grandes datasets em IA/ML.
 
 ### 5. Amazon Glacier & Glacier Deep Archive – Arquivamento de Dados
@@ -157,6 +171,7 @@ A Amazon Web Services (AWS) oferece diferentes tipos de armazenamento para atend
 * Requer tempo para recuperação (minutos a horas).
 
    Exemplos de uso:
+
    Arquivamento de logs, backups de anos anteriores, documentos fiscais.
 
 ### Resumo e Comparação
