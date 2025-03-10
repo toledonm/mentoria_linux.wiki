@@ -30,3 +30,10 @@ Encontre todos os arquivos dentro de **/projetos** que tenham a extensão .sh.
 **Crie** três arquivos dentro de **/projetos**: _log1.txt, log2.txt, log3.txt_.
 **Mova** todos para um subdiretório chamado **logs**.
 
+### Desafio 10: Criando um Link Simbólico
+Crie um link simbólico para o arquivo app.sh dentro de /home/(seu usuario) com o nome meu_app.
+
+### Desafio 11: Programando uma Tarefa Automática
+**Crie** uma tarefa agendada para exibir a mensagem "Backup realizado" a cada minuto no arquivo /var/log/backup.log.
+
+
