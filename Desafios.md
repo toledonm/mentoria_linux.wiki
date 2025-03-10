@@ -1,5 +1,5 @@
-## Desafio 1: Criando um Novo Usuário
-###     Crie um usuário chamado (seu primeiro nome) no sistema e defina uma senha para ele.
+### Desafio 1: Criando um Novo Usuário
+Crie um usuário chamado (seu primeiro nome) no sistema e defina uma senha para ele.
 
 ## Desafio 2: Criando um Grupo e Adicionando Usuários
 ###     Crie um grupo chamado sysops e adicione o usuário novato a esse grupo.
