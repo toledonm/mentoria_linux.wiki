@@ -82,18 +82,53 @@ ls | grep log
 ```
 tee
 > Redireciona a saída para um arquivo e exibe na tela.
-
+1. Salvar a saída de um comando em um arquivo e exibir na tela:
+```shell
+ls | tee lista.txt
+```
+2. Contar palavras de um arquivo e salvar o resultado:
+```shell
+wc -w texto.txt | tee contagem.txt
+```
 wc
 > Conta linhas, palavras e caracteres.
-
+1. Contar linhas, palavras e caracteres de um arquivo:
+```shell
+wc arquivo.txt
+```
+2. Contar apenas as palavras de um arquivo:
+```shell
+wc -w arquivo.txt
+```
 uniq
 > Remove linhas duplicadas consecutivas.
-
+1. Remover linhas duplicadas consecutivas de um arquivo:
+```shell
+uniq nomes.txt
+```
+2. Contar quantas vezes cada linha aparece:
+```shell
+uniq -c nomes.txt
+```
 grep
 > Filtra linhas que correspondem a um padrão.
-
+1. Buscar linhas que contêm "erro" em um log:
+```shell
+grep "erro" log.txt
+```
+2. Procurar arquivos que contêm a palavra "config":
+```shell
+grep -r "config" /etc/
+```
 awk
 > Processa e manipula texto baseado em padrões e colunas.
-
+1. Exibir apenas a segunda coluna de um arquivo CSV:
+```shell
+awk -F',' '{print $2}' dados.csv
+```
+2. Somar valores da terceira coluna de um arquivo de dados:
+```shell
+awk '{soma+=$3} END {print soma}' valores.txt
+```
 > [!IMPORTANT]
 > O AWK é considerado uma ferramenta, ela é bem completa e deve ser estudada a parte pois é bem longa a documentação e muito util.
