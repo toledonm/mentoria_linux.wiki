@@ -7,8 +7,9 @@ No Linux, stdout (saída padrão) exibe a saída normal de comandos, enquanto st
 
 1. Redirecionar a saída padrão (stdout) para um arquivo:
 
-`ls > arquivos.txt`
-
+```shell
+ls > arquivos.txt`
+```
 2. Redirecionar a saída de erro (stderr) para um arquivo:
 
 ls /diretorio_inexistente 2> erro.txt
