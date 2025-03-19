@@ -12,7 +12,9 @@ ls > arquivos.txt`
 ```
 2. Redirecionar a saída de erro (stderr) para um arquivo:
 
+```shell
 ls /diretorio_inexistente 2> erro.txt
+```
 
 # Comandos Basicos de Manipulaçao de Texto
 
