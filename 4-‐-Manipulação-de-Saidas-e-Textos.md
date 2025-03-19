@@ -6,7 +6,7 @@ No Linux, stdout (saída padrão) exibe a saída normal de comandos, enquanto st
 
 Os comandos abaixo podem ser utilizados para manipular texto em arquivos ou resultados direcionados da execução de comandos.
 
-* **cut** 
+**cut** 
 > Extrai colunas ou campos de um texto.
 * sort
 > Ordena linhas de um arquivo/texto.
