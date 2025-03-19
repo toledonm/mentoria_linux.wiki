@@ -23,6 +23,14 @@ Os comandos abaixo podem ser utilizados para manipular texto em arquivos ou resu
 cut
 > Extrai colunas ou campos de um texto.
 
+1. Extrair a primeira coluna de um arquivo CSV separado por ,:
+```shell
+cut -d',' -f1 dados.csv
+```
+2. Pegar apenas os 5 primeiros caracteres de cada linha:
+```shell
+cut -c1-5 arquivo.txt
+```
 sort
 > Ordena linhas de um arquivo/texto.
 
