@@ -8,8 +8,10 @@ Os comandos abaixo podem ser utilizados para manipular texto em arquivos ou resu
 
 * **cut** 
 > Extrai colunas ou campos de um texto.
-* sort: Ordena linhas de um arquivo/texto.
-* tr: Substitui ou remove caracteres.
+* sort
+> Ordena linhas de um arquivo/texto.
+* tr
+> Substitui ou remove caracteres.
 * head: Mostra as primeiras linhas de um arquivo.
 * tail: Exibe as últimas linhas.
 * pipe (|): Encaminha a saída de um comando para outro.
