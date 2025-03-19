@@ -1,4 +1,4 @@
-# Manipulação de SAIDAS
+# Manipulação de Saidas
 
 No Linux, stdout (saída padrão) exibe a saída normal de comandos, enquanto stderr (saída de erro) mostra mensagens de erro. Ambos podem ser redirecionados para arquivos ou outros comandos.
 
