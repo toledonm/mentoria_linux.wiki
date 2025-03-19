@@ -22,7 +22,6 @@ Os comandos abaixo podem ser utilizados para manipular texto em arquivos ou resu
 
 cut
 > Extrai colunas ou campos de um texto.
-
 1. Extrair a primeira coluna de um arquivo CSV separado por ,:
 ```shell
 cut -d',' -f1 dados.csv
@@ -33,7 +32,14 @@ cut -c1-5 arquivo.txt
 ```
 sort
 > Ordena linhas de um arquivo/texto.
-
+1. Ordenar um arquivo de nomes em ordem alfabética:
+```shell
+sort nomes.txt
+```
+2. Ordenar números em ordem crescente:
+```shell
+sort -n numeros.txt
+```
 tr
 > Substitui ou remove caracteres.
 
