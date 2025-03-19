@@ -1,0 +1,19 @@
+# Manipulação de SAIDAS
+
+No Linux, stdout (saída padrão) exibe a saída normal de comandos, enquanto stderr (saída de erro) mostra mensagens de erro. Ambos podem ser redirecionados para arquivos ou outros comandos.
+
+# Comandos Basicos de Manipulaçao de Texto
+
+Os comandos abaixo podem ser utilizados para manipular texto em arquivos ou resultados direcionados da execução de comandos.
+
+cut: Extrai colunas ou campos de um texto.
+sort: Ordena linhas de um arquivo/texto.
+tr: Substitui ou remove caracteres.
+head: Mostra as primeiras linhas de um arquivo.
+tail: Exibe as últimas linhas.
+pipe (|): Encaminha a saída de um comando para outro.
+tee: Redireciona a saída para um arquivo e exibe na tela.
+wc: Conta linhas, palavras e caracteres.
+uniq: Remove linhas duplicadas consecutivas.
+grep: Filtra linhas que correspondem a um padrão.
+awk: Processa e manipula texto baseado em padrões e colunas.
