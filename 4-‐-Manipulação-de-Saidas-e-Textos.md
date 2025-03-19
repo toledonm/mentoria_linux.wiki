@@ -26,7 +26,15 @@ pipe (|)
 
 tee
 > Redireciona a saída para um arquivo e exibe na tela.
-* wc: Conta linhas, palavras e caracteres.
-* uniq: Remove linhas duplicadas consecutivas.
-* grep: Filtra linhas que correspondem a um padrão.
-* awk: Processa e manipula texto baseado em padrões e colunas.
+
+wc
+> Conta linhas, palavras e caracteres.
+
+uniq
+> Remove linhas duplicadas consecutivas.
+
+grep
+> Filtra linhas que correspondem a um padrão.
+
+awk
+> Processa e manipula texto baseado em padrões e colunas.
