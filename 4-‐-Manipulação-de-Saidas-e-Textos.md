@@ -37,24 +37,49 @@ sort
 sort nomes.txt
 ```
 2. Ordenar números em ordem crescente:
-```bash
+```shell
 sort -n numeros.txt
 ```
 tr
 > Substitui ou remove caracteres.
 1. Substituir letras minúsculas por maiúsculas:
+```shell
 echo "linux é incrível" | tr 'a-z' 'A-Z'
+```
 2. Remover espaços extras de um texto:
+```shell
 echo "exemplo   com   espaços" | tr -s ' '
+```
 head
 > Mostra as primeiras linhas de um arquivo.
-
+1. Mostrar as primeiras 10 linhas de um arquivo:
+```shell
+head arquivo.txt
+```
+2. Exibir apenas as 5 primeiras linhas:
+```shell
+head -n 5 arquivo.txt
+```
 tail
 > Exibe as últimas linhas.
-
+1. Exibir as últimas 10 linhas de um log:
+```shell
+tail log.txt
+```
+2. Monitorar um arquivo de log em tempo real:
+```shell
+tail -f log.txt
+```
 pipe (|)
 > Encaminha a saída de um comando para outro.
-
+1. Listar arquivos e contar quantos existem:
+```shell
+ls | wc -l
+```
+2. Filtrar arquivos que contêm "log" no nome:
+```shell
+ls | grep log
+```
 tee
 > Redireciona a saída para um arquivo e exibe na tela.
 
