@@ -20,7 +20,7 @@ ls /diretorio_inexistente 2> erro.txt
 
 Os comandos abaixo podem ser utilizados para manipular texto em arquivos ou resultados direcionados da execução de comandos.
 
-cut
+### cut
 > Extrai colunas ou campos de um texto.
 1. Extrair a primeira coluna de um arquivo CSV separado por ,:
 ```shell
@@ -30,7 +30,7 @@ cut -d',' -f1 dados.csv
 ```shell
 cut -c1-5 arquivo.txt
 ```
-sort
+### sort
 > Ordena linhas de um arquivo/texto.
 1. Ordenar um arquivo de nomes em ordem alfabética:
 ```shell
@@ -40,7 +40,7 @@ sort nomes.txt
 ```shell
 sort -n numeros.txt
 ```
-tr
+### tr
 > Substitui ou remove caracteres.
 1. Substituir letras minúsculas por maiúsculas:
 ```shell
@@ -50,7 +50,7 @@ echo "linux é incrível" | tr 'a-z' 'A-Z'
 ```shell
 echo "exemplo   com   espaços" | tr -s ' '
 ```
-head
+### head
 > Mostra as primeiras linhas de um arquivo.
 1. Mostrar as primeiras 10 linhas de um arquivo:
 ```shell
@@ -60,7 +60,7 @@ head arquivo.txt
 ```shell
 head -n 5 arquivo.txt
 ```
-tail
+### tail
 > Exibe as últimas linhas.
 1. Exibir as últimas 10 linhas de um log:
 ```shell
@@ -70,7 +70,7 @@ tail log.txt
 ```shell
 tail -f log.txt
 ```
-pipe (|)
+### pipe (|)
 > Encaminha a saída de um comando para outro.
 1. Listar arquivos e contar quantos existem:
 ```shell
@@ -80,7 +80,7 @@ ls | wc -l
 ```shell
 ls | grep log
 ```
-tee
+### tee
 > Redireciona a saída para um arquivo e exibe na tela.
 1. Salvar a saída de um comando em um arquivo e exibir na tela:
 ```shell
@@ -90,7 +90,7 @@ ls | tee lista.txt
 ```shell
 wc -w texto.txt | tee contagem.txt
 ```
-wc
+### wc
 > Conta linhas, palavras e caracteres.
 1. Contar linhas, palavras e caracteres de um arquivo:
 ```shell
@@ -100,7 +100,7 @@ wc arquivo.txt
 ```shell
 wc -w arquivo.txt
 ```
-uniq
+### uniq
 > Remove linhas duplicadas consecutivas.
 1. Remover linhas duplicadas consecutivas de um arquivo:
 ```shell
@@ -110,7 +110,7 @@ uniq nomes.txt
 ```shell
 uniq -c nomes.txt
 ```
-grep
+### grep
 > Filtra linhas que correspondem a um padrão.
 1. Buscar linhas que contêm "erro" em um log:
 ```shell
@@ -120,7 +120,7 @@ grep "erro" log.txt
 ```shell
 grep -r "config" /etc/
 ```
-awk
+### awk
 > Processa e manipula texto baseado em padrões e colunas.
 1. Exibir apenas a segunda coluna de um arquivo CSV:
 ```shell
