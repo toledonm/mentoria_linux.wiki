@@ -2,6 +2,15 @@
 
 No Linux, stdout (saída padrão) exibe a saída normal de comandos, enquanto stderr (saída de erro) mostra mensagens de erro. Ambos podem ser redirecionados para arquivos ou outros comandos.
 
+## Exemplo:
+### stdout e stderr
+
+1. Redirecionar a saída padrão (stdout) para um arquivo:
+ls > arquivos.txt
+
+2. Redirecionar a saída de erro (stderr) para um arquivo:
+ls /diretorio_inexistente 2> erro.txt
+
 # Comandos Basicos de Manipulaçao de Texto
 
 Os comandos abaixo podem ser utilizados para manipular texto em arquivos ou resultados direcionados da execução de comandos.
