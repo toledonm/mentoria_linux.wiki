@@ -37,12 +37,15 @@ sort
 sort nomes.txt
 ```
 2. Ordenar números em ordem crescente:
-```shell
+```bash
 sort -n numeros.txt
 ```
 tr
 > Substitui ou remove caracteres.
-
+1. Substituir letras minúsculas por maiúsculas:
+echo "linux é incrível" | tr 'a-z' 'A-Z'
+2. Remover espaços extras de um texto:
+echo "exemplo   com   espaços" | tr -s ' '
 head
 > Mostra as primeiras linhas de um arquivo.
 
