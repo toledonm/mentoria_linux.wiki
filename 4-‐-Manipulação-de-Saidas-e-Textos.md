@@ -2,7 +2,6 @@
 
 No Linux, stdout (saída padrão) exibe a saída normal de comandos, enquanto stderr (saída de erro) mostra mensagens de erro. Ambos podem ser redirecionados para arquivos ou outros comandos.
 
-## Exemplo:
 ### stdout e stderr
 
 1. Redirecionar a saída padrão (stdout) para um arquivo:
