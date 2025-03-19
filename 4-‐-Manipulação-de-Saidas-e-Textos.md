@@ -49,5 +49,6 @@ grep
 
 awk
 > Processa e manipula texto baseado em padrões e colunas.
+
 > [!IMPORTANT]
 > O AWK é considerado uma ferramenta, ela é bem completa e deve ser estudada a parte pois é bem longa a documentação e muito util.
