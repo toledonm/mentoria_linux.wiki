@@ -11,12 +11,21 @@ cut
 
 sort
 > Ordena linhas de um arquivo/texto.
-* tr
+
+tr
 > Substitui ou remove caracteres.
-* head: Mostra as primeiras linhas de um arquivo.
-* tail: Exibe as últimas linhas.
-* pipe (|): Encaminha a saída de um comando para outro.
-* tee: Redireciona a saída para um arquivo e exibe na tela.
+
+head
+> Mostra as primeiras linhas de um arquivo.
+
+tail
+> Exibe as últimas linhas.
+
+pipe (|)
+> Encaminha a saída de um comando para outro.
+
+tee
+> Redireciona a saída para um arquivo e exibe na tela.
 * wc: Conta linhas, palavras e caracteres.
 * uniq: Remove linhas duplicadas consecutivas.
 * grep: Filtra linhas que correspondem a um padrão.
